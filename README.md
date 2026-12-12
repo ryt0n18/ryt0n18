@@ -1,6 +1,6 @@
 ## Hi, I'm Álvaro
 
-I build security tools, web projects and games, mostly with Python and TypeScript. Currently studying IT systems and networking (SMR) in Spain.
+I build security tools, web projects and games, mostly with Python and TypeScript.
 
 ### Projects
 
